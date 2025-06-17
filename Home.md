@@ -6,15 +6,19 @@
 ╚██████╔╝███████╗██║░╚███║╚█████╔╝░░╚██╔╝░░██║██████╔╝
 ░╚═════╝░╚══════╝╚═╝░░╚══╝░╚════╝░░░░╚═╝░░░╚═╝╚═════╝░
 
+***
 
-Geno Version 1.0:
-Developed in 2025–2026, this software provides interactive visualizations for key genomic analyses, including:
-Manhattan plots
-Three-dimensional PCA
-SNP density heatmaps
-Relationship matrices
-Admixture plot
-ROH regions in a population
+
+## **GENOVIS**: A python package for visualizing different population genetic analyses
+
+* Developed in 2025 Summer
+* This software provides interactive visualizations for key genomic analyses, including:
+1. Manhattan plots
+2. Three-dimensional PCA
+3. SNP density heatmaps
+4. Relationship matrices
+5. Admixture plot
+6. ROH regions in a population
 Usage:
   genovis <command> [options]
 
@@ -27,3 +31,4 @@ Commands:
   rohpainter Run ROH plotting  (ROHpainter.py)
 
 All options after the command are passed through to the underlying script.
+***
