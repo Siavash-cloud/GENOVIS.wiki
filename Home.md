@@ -31,7 +31,7 @@ GENOVIS is a command-line suite for high-quality genomic data visualizations, in
 - [Installation & Requirements](#installation--requirements)
 - [General Usage](#general-usage)
 - [Available Modules](#available-modules)
-- [manplot](#manplot)
+>  - [manplot](#manplot)
 - [Examples](#examples)
 - [FAQ / Troubleshooting](#faq--troubleshooting)
 - [Contact](#contact)
