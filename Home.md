@@ -47,7 +47,7 @@ GENOVIS is a command-line suite for high-quality genomic data visualizations, in
 ## General Usage
 
 Use the main wrapper to access all modules:
-```bash
+
 python GENOVIS.py <command> [options]
 
 Available commands:
