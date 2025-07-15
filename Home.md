@@ -49,3 +49,28 @@ GENOVIS is a command-line suite for high-quality genomic data visualizations, in
 Use the main wrapper to access all modules:
 ```bash
 python GENOVIS.py <command> [options]
+
+Available commands:
+
+3dpca
+
+manplot
+
+mapden
+
+relmap
+
+admix
+
+rohpainter
+
+Available Modules
+manplot.py: Manhattan Plot
+Draws a Manhattan plot for genome-wide association data.
+
+Input:
+Tab-delimited file with columns: Chromosome, Position, Value (no header).
+
+Example usage:
+`python GENOVIS.py manplot --d input.txt --out plot --ft png`
+
