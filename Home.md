@@ -75,7 +75,7 @@ admix
 
 rohpainter
 
-Available Modules
+## Available Modules
 
 ### manplot
 
