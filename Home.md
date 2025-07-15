@@ -107,4 +107,14 @@ Main options:
 
 --ft Output format (pdf, png, svg, etc.) (default: png)
 
+### 3dpca
 
+Displays PCA results in 3D (static image or animation).
+
+Input:
+
+--evec Eigenvector file
+
+--eval Eigenvalue file
+
+Example usage:
