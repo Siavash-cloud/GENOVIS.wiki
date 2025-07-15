@@ -118,3 +118,7 @@ Input:
 --eval Eigenvalue file
 
 Example usage:
+
+    ```bash
+    python GENOVIS.py 3dpca --evec eigenvec.txt --eval eigenval.txt --mode solid --ft pdf
+    ```
