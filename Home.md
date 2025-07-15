@@ -75,3 +75,15 @@ Example usage:
 
 `python GENOVIS.py manplot --d input.txt --out plot --ft png`
 
+Main options:
+--d Input file (chr, pos, value) (required)
+--c Colormap (default: plasma)
+--nc Number of colors (default: 10)
+--x Figure width (default: 8.4)
+--y Figure height (default: 4)
+--f Font family (default: Calibri)
+--fs Font size (default: 14)
+--out Output file prefix (default: manplot_out)
+--ft Output format (pdf, png, svg, etc.) (default: png)
+
+
