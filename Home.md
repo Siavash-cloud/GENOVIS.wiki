@@ -74,7 +74,7 @@ rohpainter
 
 Available Modules
 
-### manplot.py: Manhattan Plot
+### manplot
 
 Draws a Manhattan plot for genome-wide association/Selection signatures results.
 
