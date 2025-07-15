@@ -109,7 +109,7 @@ Main options:
 
 ### 3dpca
 
-Displays PCA results in 3D (static image or animation).
+Plot a 3D-PCA plot,
 
 Input:
 
