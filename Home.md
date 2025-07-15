@@ -1,7 +1,7 @@
 # GENOVIS: Genomics Visualization Toolkit
 
 **Version 1.0**  
-**Developers:** S. Salek Ardestani, A. Bielke, E. Mohandesan  
+**Developers:** S. Salek Ardestani, E. Mohandesan  
 **Contact:** siasia6650@gmail.com
 
 ---
