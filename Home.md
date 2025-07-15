@@ -73,7 +73,9 @@ admix
 rohpainter
 
 Available Modules
-manplot.py: Manhattan Plot
+
+### manplot.py: Manhattan Plot
+
 Draws a Manhattan plot for genome-wide association data.
 
 Input:
