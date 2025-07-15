@@ -76,15 +76,15 @@ Available Modules
 
 ### manplot.py: Manhattan Plot
 
-Draws a Manhattan plot for genome-wide association data.
+Draws a Manhattan plot for genome-wide association/Selection signatures results.
 
 Input:
-Tab-delimited file with columns: Chromosome, Position, Value (no header).
+Tab-delimited file with columns: Chromosome, Position, Value (Without headers).
 
 Example usage:
 
 ```bash
-python GENOVIS.py manplot --d input.txt --out plot --ft png
+python GENOVIS.py manplot --d Fst_results.txt --out plot --ft png
 ```
 
 Main options:
