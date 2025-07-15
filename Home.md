@@ -20,5 +20,5 @@
 5. Admixture plot
 6. ROH regions in a population
 
-`Installation & Prerequisites`
+**Installation & Prerequisites**
 1. 
