@@ -86,7 +86,7 @@ python GENOVIS.py manplot --d input.txt --out plot --ft png
 ```
 
 Main options:
---d Input file (chr, pos, value) (required)
+"--d Input file (chr, pos, value) (required)"
 --c Colormap (default: plasma)
 --nc Number of colors (default: 10)
 --x Figure width (default: 8.4)
