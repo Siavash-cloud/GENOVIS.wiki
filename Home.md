@@ -73,7 +73,7 @@ Tab-delimited file with columns: Chromosome, Position, Value (no header).
 
 Example usage:
 
-bash``python GENOVIS.py manplot --d input.txt --out plot --ft png``
+`python GENOVIS.py manplot --d input.txt --out plot --ft png`
 
 Main options:
 --d Input file (chr, pos, value) (required)
