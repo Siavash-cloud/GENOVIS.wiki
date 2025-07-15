@@ -72,5 +72,6 @@ Input:
 Tab-delimited file with columns: Chromosome, Position, Value (no header).
 
 Example usage:
+
 `python GENOVIS.py manplot --d input.txt --out plot --ft png`
 
