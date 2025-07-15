@@ -9,7 +9,7 @@
 ***
 
 
-## **GENOVIS**: A python package for visualizing different population genetic analyses
+## **GENOVIS**: A Python package for visualizing different population genetic analyses
 
 * Developed in 2025 Summer
 * This software provides interactive visualizations for key genomic analyses, including:
@@ -20,7 +20,9 @@
 5. Admixture plot
 6. ROH regions in a population
 
-**Installation & Prerequisites**
+**Installation**
 
 
-1. 
+1. Clone the repository:
+`git clone https://github.com/yourusername/genovis.git`
+`cd genovis`
