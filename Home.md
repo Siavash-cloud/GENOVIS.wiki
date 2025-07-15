@@ -21,7 +21,7 @@
 6. ROH regions in a population
 
 Usage:
-genovis <command> [options]
+*``genovis <command> [options]
 
 Commands:
   3dpca    Run 3D PCA plotting (3D-PCA-plot.py)
