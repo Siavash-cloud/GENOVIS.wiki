@@ -6,7 +6,7 @@
 ╚██████╔╝███████╗██║ ╚████║╚██████╔╝ ╚████╔╝ ██║███████║
 ╚═════╝ ╚══════╝╚═╝  ╚═══╝ ╚═════╝   ╚═══╝  ╚═╝╚══════╝
 ```
-# GENOVIS: Genomics Visualization Toolkit
+# GENOVIS: Population Genomics Visualization Toolkit
 
 **Version 1.0**  
 **Developers:** S. Salek Ardestani, E. Mohandesan  
@@ -30,7 +30,6 @@ GENOVIS is a command-line suite for high-quality genomic data visualizations, in
 
 - [Installation & Requirements](#installation--requirements)
 - [General Usage](#general-usage)
-- [Available Modules](#available-modules)
   - [manplot](#manplot)
   - [3dpca](#3dpca)
   - [mapden](#mapden)
@@ -63,21 +62,71 @@ python GENOVIS.py <command> [options]
 
 Available commands:
 
-3dpca
+#### <i>3dpca</i>
 
-manplot
+#### <i>manplot</i>
+Draws a Manhattan plot for genome-wide association/Selection signatures results.
 
-mapden
+Input:
+Tab-delimited file with columns: Chromosome, Position, Value (Without headers).
 
-relmap
+Example usage:
 
-admix
+```bash
+python GENOVIS.py manplot --d Fst_results.txt --out plot --ft png
+```
 
-rohpainter
+required option:
+
+<i>--d:</i> input dataframe(1th column:chromosome, 2th column:position, 3th column:value)
+
+Optional options:
+
+##### <i>--c:</i> Colormap user want to use (please see https://matplotlib.org/stable/users/explain/colors/colormaps.html, default: plasma, string)
+
+##### <i>--nc:</i> Number of colors to chose from colormap (default: 10, integer)
+
+##### <i>--a:</i> The alpha blending value, between 0 (transparent) and 1 (opaque)
+
+##### <i>--sug1:</i> Suggestive line 1 (default:None, float)
+
+##### <i>--sug1c:</i> Color of suggestive line 1 (default:None, string)
+
+##### <i>--sug2:</i> Suggestive line 2 (default:None, float)
+
+##### <i>--sug2c:</i> Color of suggestive line 2 (default:None, string)
+
+##### <i>--x:</i> Figure width (default: 8.4, float)
+
+##### <i>--xlab:</i> X axis label (default:Chromosome, string)
+
+##### <i>--xt:</i>  Font size of xticks default: 9, float)
+
+##### <i>--y:</i> Figure height (default: 4, float)
+
+##### <i>--ylab:</i> Y axis label (default:Value, string)
+
+##### <i>--yt:</i>  Font size of yticks (default: 9, float)
+
+##### <i>--f:</i> Font family (default: Calibri, string)
+
+##### <i>--fs:</i> Font size (default: 14, float)
+
+##### <i>--o:</i> Output file prefix (default: manplot_out, string)
+
+##### <i>--ft:</i> Output format (pdf, tif, tiff, jpg, jpeg, eps, pgf, png, ps, raw, rgba, svgz, svg or webp) (default: png, string)
+
+#### <i>mapden</i>
+
+#### <i>relmap</i>
+
+#### <i>admix</i>
+
+#### <i>rohpainter</i>
 
 ## Available Modules
 
-### manplot
+### <i>manplot</i>
 
 Draws a Manhattan plot for genome-wide association/Selection signatures results.
 
@@ -110,7 +159,7 @@ Main options:
 
 --ft Output format (pdf, png, svg, etc.) (default: png)
 
-### 3dpca
+### <i>3dpca</i>
 
 Plot a 3D-PCA plot,
 
