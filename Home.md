@@ -73,12 +73,12 @@ Tab-delimited file with columns: Chromosome, Position, Value (Without headers).
 Example usage:
 
 ```bash
-python GENOVIS.py manplot --d Fst_results.txt --out plot --ft png
+python GENOVIS.py manplot --d Pi.txt --c tab20 --nc 10 --ylab “π” --f "Times New Roman" --o Pi --ft jpg --dpi 4000 --sug1 0.0000158384 --sug2 0.000000236241 --s 1 --sug1c red --sug2c blue
 ```
 
-required option:
+Required option:
 
-<i>--d:</i> input dataframe(1th column:chromosome, 2th column:position, 3th column:value)
+##### <i>--d:</i> input dataframe(1th column:chromosome, 2th column:position, 3th column:value)
 
 Optional options:
 
@@ -114,9 +114,15 @@ Optional options:
 
 ##### <i>--o:</i> Output file prefix (default: manplot_out, string)
 
+##### <i>--dpi:</i> Pixel density (default: 300, integer)
+
 ##### <i>--ft:</i> Output format (pdf, tif, tiff, jpg, jpeg, eps, pgf, png, ps, raw, rgba, svgz, svg or webp) (default: png, string)
 
 #### <i>mapden</i>
+
+##### <i>--m:</i> PLINK Genome map file (1th column: Chromosome, 2nd column: SNPID, 3rd column: Genetic distance (morgans), 4th column: Base-pair position)
+
+##### <i>--dpi:</i> Pixel density (default: 300, integer)
 
 #### <i>relmap</i>
 
