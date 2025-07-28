@@ -158,53 +158,78 @@ python GENOVIS.py relmap --rf col --relfile Relmap_pop_avg.col --t “Relationsh
 
 
 ---
+#### <i>3dpca</i>
+Visualizes PCA results in three dimensions
+
+Input:
+
+
+
+
+---
+#### <i>admix</i>
+Draws admixture proportions across individuals
+
+Input:
+
+Tab-delimited file with columns: 1st column: population label, 2nd column: Individual IDs, 3rd column: K1 to Kn (Without headers)
+
+Required option:
+
+##### <i>--d:</i> Input dataframe (1st column: population label, 2nd column: Individual IDs, 3rd column: K1 to Kn)
+
+Optional options:
+
+##### <i>--c:</i> Colormap (string) user wants to use (please see https://matplotlib.org/stable/users/explain/colors/colormaps.html, default: plasma)
+##### <i>--sl:</i> Show individual labels ("true" or "false", default: false, string)
+##### <i>--x:</i> Width size (float) of figure (default: 8.4, float)
+##### <i>--y:</i> Height size (float) of figure (default: 4, float)
+##### <i>--f:</i> Font family (string) of figure (default: Calibri, string)
+##### <i>--fs:</i> Font size (default: 14, float)
+##### <i>--o:</i> Output file prefix (default: admix_plot, string)
+##### <i>--dpi:</i> Pixel density (integer) of figure (default: 300)
+##### <i>--ft:</i> Output format (formats: pdf, tif, tiff, jpg, jpeg, eps, pgf, png, ps, raw, rgba, svgz, svg or webp, default: png, string)
+
+Example usage:
+
+```bash
+python GENOVIS.py admix --d K11.txt --f "Times New Roman" --o K11 --x 12 --y 3 --fs 12 --ft jpg --dpi 3000 --c gnuplot
+```
+
+![K11](https://github.com/user-attachments/assets/77e97caf-6493-46f8-b941-b88252d06f6c)
+
+---
 
 #### <i>manplot</i>
 Draws a Manhattan plot for genome-wide association/Selection signatures results.
 
 Input:
+
 Tab-delimited file with columns: Chromosome, Position, Value (Without headers).
 
 Required option:
 
-##### <i>--d:</i> input dataframe (1th column:chromosome, 2th column:position, 3th column:value, string)
+##### <i>--d:</i> Input dataframe (1th column:chromosome, 2th column:position, 3th column:value, string)
 
 Optional options:
 
 ##### <i>--c:</i> Colormap (string) user wants to use (please see https://matplotlib.org/stable/users/explain/colors/colormaps.html, default: plasma)
-
 ##### <i>--nc:</i> Number of colors (integer) to choose from colormap (default: 10)
-
 ##### <i>--a:</i> The alpha blending value (float), between 0 (transparent) and 1 (opaque)
-
 ##### <i>--sug1:</i> Suggestive line 1 (float) to highlight significant SNPs (default: None)
-
 ##### <i>--sug1c:</i> Color (string) of suggestive line 1 (default: None)
-
 ##### <i>--sug2:</i> Suggestive line 2 (float) to highlight significant SNPs (default: None)
-
 ##### <i>--sug2c:</i> Color (string) of suggestive line 2 (default: None)
-
 ##### <i>--x:</i> Width size (float) of figure (default: 8.4)
-
 ##### <i>--xlab:</i> Label (string) of X axis (default: Chromosome)
-
-##### <i>--xt:</i>  Font size (float) of xticks default: 9)
-
+##### <i>--xt:</i>  Font size (float) of xticks (default: 9)
 ##### <i>--y:</i>  Height (float) of figure (default: 4)
-
 ##### <i>--ylab:</i> Label (string) of Y axis (default: "Value")
-
 ##### <i>--yt:</i>  Font size (float) of yticks (default: 9)
-
 ##### <i>--f:</i> Font family (string) of figure (default: Calibri)
-
 ##### <i>--fs:</i> Font size (float) of X and Y lables(default: 14)
-
 ##### <i>--o:</i> Output file prefix (default: manplot_out, string)
-
 ##### <i>--dpi:</i> Pixel density (integer) of figure (default: 300)
-
 ##### <i>--ft:</i> Output format (formats: pdf, tif, tiff, jpg, jpeg, eps, pgf, png, ps, raw, rgba, svgz, svg or webp, default: png, string)
 
 
